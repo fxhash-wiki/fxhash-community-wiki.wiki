@@ -1,6 +1,6 @@
 # Be Good, do no Harm
 
-These are the values, guidelines, and motives of fxhash and the community. 
+These are the values, guidelines, and motives of fxhash and the community. By using the platform we accept the Code of Conduct and align ourselves with the values expressed in the Artistis Ethic.
 
 We are happy to have you. Please take your time – we will be waiting for you.
 
