@@ -9,22 +9,22 @@ _If you prefer the hard facts, skip to the Code of Conduct, which is derived fro
 ## Code Licensing and Algorithmic Rights
 We are in an open space and open ecosystem, and we created informal laws and manners to which we all adhere. In programming, for example, it is licensing. We respect the intellectual property of other developers and their choice of licence type. When we use other people's code, we make sure to copy and honour the licence agreement. 
 
-We also provide our own code with a license of some kind. Components that are not licensed or are subject to certain restrictions cannot be distributed on the platform. Therefore, we always check if we can really use each and every piece of code and resources in our work, to prevent issues with the project or generated tokens.
+We also provide our own code with a license of some kind _[1]_. Components that are not licensed or are subject to certain restrictions cannot be distributed on the platform. Therefore, we always check if we can really use each and every piece of code and resources in our work, to prevent issues with the project or generated tokens.
 
 ## Art Licensing, Copyminting, and Attribution
 We make art for collectors, enthusiasts, fans, seekers, wanderers, curious people. Are we really making it for them though? That depends - there are different types of licensing agreements for the result of particular code iterations - i.e. individual NFTs or generative tokens. Some results are royalty-free (e.g. copyleft or CC0 license), some have flat percentages as royalty payment on resales, others might have slightly more complex usage and commercial distribution rights - this can vary from project to project; in the end, the artist always has the choice. Let’s be transparent in our licensing requirements, and provide our collectors with information on how they can use and potentially monetize generated tokens, let’s provide colleagues and developers with a clear license if they want to learn from our own generative algorithms. 
 
-As collectors, we respect the licence the artist chooses for their projects and generated tokens, we honour their intellectual property rights – in fact, we cherish them, since we decided to mint a token from a project. We would never impersonate the creator of the work (unless intended by the artist), or make their work our own, reaping the fruits and fame of their labour and passion. We do not steal ideas or copy projects. There is nothing artistic in repeatedly  copyminting open-sourced works of art and selling them to unsuspecting humans. Thus copyminting of any sort will not be tolerated. Immediately provable copymints and unauthorized derivatives of other generative artworks will be rejected immediately.
+As collectors, we respect the licence the artist chooses for their projects and generated tokens, we honour their intellectual property rights – in fact, we cherish them, since we decided to mint a token from a project. We would never impersonate the creator of the work (unless intended by the artist), or make their work our own, reaping the fruits and fame of their labour and passion. We do not steal ideas or copy projects. There is nothing artistic in repeatedly _[2]_ copyminting open-sourced works of art and selling them to unsuspecting humans. Thus copyminting of any sort will not be tolerated. Immediately provable copymints and unauthorized derivatives of other generative artworks will be rejected immediately.
 
 ## Generative Guarantee
 In this, each project and token is unique. Everything has a history, a description, different characteristics, and destinies. As artists, we also want to guarantee this. Therefore, we will not launch the same project on different platforms or chains, which would not be fair to our collectors. Projects launched on fxhash become part of the community and common identity of fxhash – therefore, fxhash projects will not be relaunched on other platforms or chains. 
 
-We also want to guarantee that each token itself is unique - neither developers and artists nor collectors can decide and know how the token will definitely look at the end. To achieve this, we use several methods, most importantly a pseudo-random number generator . Each project includes some form of random function for generative creation, and each token is unique in its expression – each token is generative and uses a deterministic approach to randomness. And as artists, we guarantee that there is enough variability and variance in our project to allow our chosen collection size . 
+We also want to guarantee that each token itself is unique - neither developers and artists nor collectors can decide and know how the token will definitely look at the end. To achieve this, we use several methods, most importantly a pseudo-random number generator _[3]_. Each project includes some form of random function for generative creation, and each token is unique in its expression – each token is generative and uses a deterministic approach to randomness. And as artists, we guarantee that there is enough variability and variance in our project to allow our chosen collection size _[4]_. 
 
 ## Artistic Vision
 This uniqueness is also the art of our craft. Through the act of an idea incarnate interpreted, the code and programme become a work of art, and a generator of further art pieces - just as the artist's concept finds expression as a project, so does the collector's perception of the project finds expression as an NFT through the act of minting. Artwork necessitates Art, Creator necessitates Creation.
 
-Thus, when we look at our projects and tokens, we consider, view, and value them as pieces of art, as expressions of an automated extension of the artist. We do not mass-produce content. We don't tokenize securities . We give meaning and message to code. We value art in beauty - and there is no token for beauty. Our art has a substrate and a context. We speak within our expression and code, and we are part of the fxhash community, representing it.
+Thus, when we look at our projects and tokens, we consider, view, and value them as pieces of art, as expressions of an automated extension of the artist. We do not mass-produce content. We don't tokenize or trade in securities _[5]_. We give meaning and message to code. We value art in beauty - and there is no token for beauty. Our art has a substrate and a context. We speak within our expression and code, and we are part of the fxhash community, representing it.
 
 ## Content Moderation
 As all projects are part of fxhash and represent fxhash in the generative art space, it is important to us, that all adhere to the same ideals and to have a common understanding of the values embodied by the fxhash community and identity/brand. We refrain from the use of sexism, homophobia, transphobia, ageism, extremism, fundamentalists, abusive, or other harmful/hateful concepts and ideological tendencies, and we will not reproduce these concepts for the sake of provocation or unreflective/non-contextualized debate and presentation. If your work is abusive or includes harmful or damaging narratives, it will be rejected. We believe in freedom of expression, however, if your artwork promotes hatred of a group of people, this constitutes a damaging narrative and your work will be rejected.
@@ -67,3 +67,17 @@ These consequences may be announced or happen without notice or indication (“s
 ## wagmi
 Don’t ask what fxhash can do for you, but ask what you can do to make fxhash a better place for everyone 💚.
 
+## Footnotes
+
+
+***
+
+> _**[1]**  A lot of good information and a simple overview of possible Open Source licences can be found at https://choosealicense.com/. A good way to do this is using a LICENSE.md file and refer to it in a comment within your code. This file should contain any relevant licensing information including licensing for your code, included libraries, and any derived code._
+
+> _**[2]**  Repeated - the first project employing copyminting can/could still be considered an artistic self-referential act of disclosure or exploitation of an unmoderated system – or something like that._
+
+> _**[3]**  There are different ways to include variation, for now we advise your to use the fxhash and fxrand() functions, as outlined on the fxhash website. There is also a community tool for more random function at @liamegan1/fxhash-helpers._
+
+> _**[4]**  Ideally there should be maximum of a third of the total amount of combinations of traits chosen as collection size._
+
+> _**[5]**  Purchases on fxhash do not constitute as investments, purchase does not convey unlimited rights of an NFT (see Licensing) or claims towards the fxhash platform or team._
