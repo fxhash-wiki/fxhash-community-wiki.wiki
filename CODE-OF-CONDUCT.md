@@ -1,4 +1,4 @@
-This is a more succinct and sparser overview of the various points and stances formulated in the Artists Ethic. It is written in RFC2119 -compliant terms.
+This is a more succinct and sparser overview of the various points and stances formulated in the Artists Ethic. It is written in RFC2119-compliant _[1]_ terms. By using the platform you accept and understand the terms written in the Code of Conduct.
 
 > The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL
 > NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and
@@ -53,7 +53,7 @@ I _MUST_ use a source of randomness for the generation/display of my generative 
 
 The source of randomness _MUST_ have a (by humans) perceptible influence on the generation of the tokens.
 
-I _MAY_ use alternative sources of randomness if the variance of the influence is high enough .
+I _MAY_ use alternative sources of randomness if the variance of the influence is high enough _[2]_.
 
 # Artistic Vision
 
@@ -139,3 +139,11 @@ I _MUST NOT_ try to circumvent any repercussions or consequences from a violatio
 ## Commitment
 
 _**By using the platform I agree and accept the rights, obligations, and opportunities described in the Code of Conduct.**_
+
+## Footnotes
+
+***
+
+> _**[1]**  A guideline on technical writing and requirements/specifications, more at https://datatracker.ietf.org/doc/html/rfc2119_ 
+
+> _**[2]**  This could be a time moment, an address hash, custom input, or an oracle. Note: Most of the mentioned examples are not (yet) supported. When in doubt, just fxrand() and make values based on fxhash._ 
