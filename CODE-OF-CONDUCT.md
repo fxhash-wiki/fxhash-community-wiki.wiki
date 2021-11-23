@@ -124,7 +124,7 @@ I _SHOULD NOT_ spam or grieve others into my project.
 
 I _SHALL NOT_ create multiple wallets to create different projects, unless part of artistic vision and communicated to a community-trusted member.
 
-# CONSEQUENCES 
+# Consequences
 
 I _MUST_ accept that fxhash can remove or restrict the display of my project or tokens if it/they violate parts of the Code of Conduct or Artistis Ethic.
 
