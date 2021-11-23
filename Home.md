@@ -1,0 +1,10 @@
+# Intro
+fxhash is an open platform where artists can mint generative tokens that are stored on the Tezos blockchain. The philosophy of fxhash is simple: provide tools so that generative artists have a space to mint their works that are meant to be generative. **No curation, open to all**. Every one of us is fxhash.
+
+To make this possible, we provide a set of fxhash smart contracts, immutably stored on the blockchain. No one can ban code, no one can steal a token; everything is transparent, traceable, and open on the chain. 
+
+You can also create, mint, sell, and view all these tokens and projects right here on the fxhash platform. We offer projects a platform, showcase them, empower them - and in doing so, we have a moral responsibility towards society and the community. It is important to us that all of us, whether collectors or creators, agree on certain basic moral and ethical principles. _We are fxhash_. All the projects and artists who benefit from the public platform on fxhash, every collector and fan who trusts the platform and the artists, the developers who build the common core on which we operate together - you are fxhash.
+
+It makes us very happy and proud that you made the journey to us and want to launch a project on fxhash. You can do that right now, or whenever you want. There are no rules, commandments, prohibitions, or laws - when it comes to smart contracts, the code is the law. When it comes to fxhash as a platform, we have a "**Code of Conduct**” and “**Artistis Ethic**". This embodies the values of the platform, communities, artists, collectors, and developers. We commit ourselves to these high standards to ensure a sustainable, equitable and excellent ecosystem with a transparent, self-governing community of and for generative art.
+
+Please familiarise yourself with our Code. We expect artists using the platform to know and follow the Code, and we reserve the right to sanction non-compliant activities. In the worst case, this can lead to complete deplatforming - the project will not be displayed, will not be able to be traded on the platform, and will be branded as such.
