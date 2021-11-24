@@ -140,7 +140,7 @@ I _MUST NOT_ try to circumvent any repercussions or consequences from a violatio
 
 _**By using the platform I agree and accept the rights, obligations, and opportunities described in the Code of Conduct.**_
 
-## Footnotes
+# Footnotes
 
 ***
 
