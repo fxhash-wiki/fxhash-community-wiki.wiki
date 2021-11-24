@@ -82,4 +82,4 @@ Don’t ask what fxhash can do for you, but ask what you can do to make fxhash a
 
 > _**[5]**  Purchases on fxhash do not constitute as investments, purchase does not convey unlimited rights of an NFT (see Licensing) or claims towards the fxhash platform or team._
 
-_Revision alpha_ 
+_Revision alpha - 24/11/21_ 
