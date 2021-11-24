@@ -147,3 +147,5 @@ _**By using the platform I agree and accept the rights, obligations, and opportu
 > _**[1]**  A guideline on technical writing and requirements/specifications, more at https://datatracker.ietf.org/doc/html/rfc2119_ 
 
 > _**[2]**  This could be a time moment, an address hash, custom input, or an oracle. Note: Most of the mentioned examples are not (yet) supported. When in doubt, just fxrand() and make values based on fxhash._ 
+
+_Revision alpha_ 
