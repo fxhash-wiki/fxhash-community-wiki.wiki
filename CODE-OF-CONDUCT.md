@@ -1,4 +1,4 @@
-This is a more succinct and sparser overview of the various points and stances formulated in the Artists Ethic. It is written in RFC2119-compliant _[1]_ terms. By using the platform you accept and understand the terms written in the Code of Conduct.
+This is a more succinct and sparser overview of the various points and stances formulated in the Artistis Ethic. It is written in RFC2119-compliant _[1]_ terms. By using the platform you accept and understand the terms written in the Code of Conduct.
 
 > The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL
 > NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and
