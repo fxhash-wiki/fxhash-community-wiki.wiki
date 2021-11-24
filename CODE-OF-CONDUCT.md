@@ -148,4 +148,4 @@ _**By using the platform I agree and accept the rights, obligations, and opportu
 
 > _**[2]**  This could be a time moment, an address hash, custom input, or an oracle. Note: Most of the mentioned examples are not (yet) supported. When in doubt, just fxrand() and make values based on fxhash._ 
 
-_Revision alpha_ 
+_Revision alpha - 24/11/21_ 
