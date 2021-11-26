@@ -6,7 +6,7 @@ This is a more succinct and sparser overview of the various points and stances f
 > RFC 2119.
 
 # Code Licensing and Algorithmic Rights
-I _SHALL_ indicate the license of all components and libraries used within the project.
+I _MUST_ indicate the license of all components and libraries used within the project.
 
 My project and the license of my project _MUST_ be compatible with all component’s licenses.
 
@@ -150,4 +150,4 @@ _**By using the platform I agree and accept the rights, obligations, and opportu
 
 > _**[2]**  This could be a time moment, an address hash, custom input, or an oracle. Note: Most of the mentioned examples are not (yet) supported. When in doubt, just fxrand() and make values based on fxhash._ 
 
-_Revision alpha - 24/11/21_ 
+_Revision alpha - 26/11/21_ 
