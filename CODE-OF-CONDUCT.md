@@ -40,11 +40,13 @@ I _SHALL NOT_ impersonate the original creator of the art and imply that I creat
 
 I _SHALL NOT_ neither breach the developers' license nor the art license of projects and tokens.
 
-# Generative Gurantee
+# Generative Guarantee
 
 I _SHALL NOT_ copy my own already launched projects and republish them on fxhash.
 
 I _SHALL NOT_ copy my already launched fxhash projects and republish them on other platforms or chains/mediums.
+
+I _MUST_ change and alter the code in significant ways, if I want to relaunch my own already launched project on fxhash and I _MUST_ indicate that fact as part of the project description.
 
 I _SHOULD_ ensure that there is enough variability and visual variance in the generative algorithm and set a realistic amount as collection size (e.g. 1/3 
 of the amount of total trait combinations possible).
