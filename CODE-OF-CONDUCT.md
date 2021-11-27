@@ -84,11 +84,15 @@ I _SHOULD_ do my best to prevent the exploitability of the art in out-of-context
 
 I _SHOULD_ include content warnings for things like sudden loud sounds, flashing colours, stroboscopic effects, or graphical display of sensitive topics.
 
+I _MUST_ make sure that the code I provide is optimized and will not break the site, hog resources, or create any performance or security issues for the users or the platform.
+
 # Liability, Diligence, and Risks
 
 I _MUST_ acknowledge that the platform is in beta and as such things may change or break.
 
 I _SHALL_ ensure that my generative algorithm is tested, free from bugs, and works as intended.
+
+I _SHALLL_ ensure that my generative algorithm will not freeze, break, or slow down the site, project page, marketplace, or personal collection pages due to rendering or complex code.
 
 I _MUST NOT_ hold the fxhash platform, team, or community liable for any damages that arise from use and interaction on the platform or with the contracts.
 
