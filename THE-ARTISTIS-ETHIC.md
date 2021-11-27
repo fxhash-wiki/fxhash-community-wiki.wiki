@@ -32,6 +32,7 @@ As all projects are part of fxhash and represent fxhash in the generative art sp
 Agitators can either take the art out of context to stir unrest or try to sneak in these concepts into the fxhash community. Art lives in a free and diverse world. Colours are on a spectrum, the medium is exchangeable, each day new art forms are created, and another artist is born. Let’s embrace this.
 
 We look out after each other, we gm, and we are aware of other people. If applicable, it is sensible to include content warnings for things like sudden loud sounds, flashing colours, stroboscopic effects, or graphical display of sensitive topics.
+This also applies to code quality - we should strive to create generative algorithms that perform well. There is no artistic merit (see _[2]_) in breaking the frontend platform for users viewing your token by repeated rendering and hogging all the RAM.
 
 ## Liability, Diligence, and Risks
 THE PLATFORM IS IN BETA. Especially during beta, things may be volatile here and there. Your tokens are as safe as the smart contracts on fxhash, and even if the platform is gone, your tokens will stay in your wallet. Nobody can change a token after a mint. As artists and developers, we take great pride in your generative code and projects, as such, we make sure that each generative algorithm is sufficiently tested and free from errors. The platform can not be made liable for any problems or damages due to the use of the platform or contracts.
@@ -42,6 +43,8 @@ We do our own due diligence, as an individual, community, team, and platform. No
 
 A transparent on-chain reporting system can be used to report projects that violate the Artistis Ethic or terms of the Code of Conduct. Every collector can choose to report a project, and after enough reports, a team of trusted community members will examine the reports and choose actions. 
 The platform can not refund mints of violating projects, and the platform can not take away or burn already minted tokens. It can not be made liable for any loss of funds or tokens. The platform fxhash is not responsible for the content of projects displayed and will remove any projects violating the Code of Conduct. It can not be held responsible for breach of third-party licenses. Acquiring art on fxhash does not constitute investment, and no further revenue or value shall be expected. It’s just jpegs fren, right-click-save them.
+
+Projects that are coded badly in such a way that they attack the stability of the website may be removed.
 
 ## Good Manners
 As part of the NFT community, we embrace the culture that sprouted within these spaces. We gm each other, we are nice, and we all gonna make it. The rigid values and stratification of society have no place in web3 and crypto space. Don’t let the institutions steal your jpegs. Don’t let VCs eat your project from within. Don’t let HFs manipulate you and make you greedy.
